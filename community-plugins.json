@@ -25135,5 +25135,12 @@
     "author": "guchang",
     "description": "This plugin has not been manually reviewed by Obsidian staff. A schedule-focused Obsidian plugin for capturing ideas, managing notes and tasks, and boosting personal productivity.",
     "repo": "guchang/Odaily-Plugin"
+  },
+  {
+    "id": "obsidrop",
+    "name": "ObsiDrop",
+    "author": "Diexar Labs",
+    "description": "Google Keep–style quick-capture card grid for Obsidian. Capture notes on Android via the companion app, sync via Syncthing, and see them as cards in your vault. Offline, no account, every note is plain Markdown.",
+    "repo": "Diexar-Labs/obsidrop"
   }
 ]
