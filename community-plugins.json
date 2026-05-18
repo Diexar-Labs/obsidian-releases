@@ -27207,5 +27207,12 @@
     "author": "yinshaohua",
     "description": "This plugin has not been manually reviewed by Obsidian staff. A unified calendar view syncing events from Google Calendar, CalDAV, and ICS feeds into one beautiful interface.",
     "repo": "yinshaohua/UniCalendar"
+  },
+  {
+    "id": "jotdrop",
+    "name": "JotDrop",
+    "author": "Diexar Labs",
+    "description": "Google Keep–style quick-capture card grid. Capture notes on Android via the companion app and see them as cards in your vault. Offline, no account, every note is plain Markdown.",
+    "repo": "Diexar-Labs/jotdrop"
   }
 ]
